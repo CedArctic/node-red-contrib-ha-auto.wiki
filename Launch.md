@@ -1,4 +1,4 @@
-# HA-Auto Launch Node
+# Launch Node
 
 This node accepts connections from Automation nodes and builds the final full HA-Auto configuration.
 Each time a message is received, the node generates a configuration, adds it to msg.payload and sends the message.
