@@ -54,10 +54,10 @@ Similarly, you can compare a full dictionary to another but cannot use individua
 
 ### List of operators:
 
-- **String Operators:** '~', '!~', '==', '!='
-- **Numeric Operators:** '>', '<', '==', '!='
-- **Boolean / Logical Operators:** 'AND', 'OR', 'NOT', 'XOR', 'NOR', 'XNOR', 'NAND'
-- **List and Dictionary Operators:** '==', '!='
+- **String Operators:** `~`, `!~`, `==`, `!=`
+- **Numeric Operators:** `>`, `<`, `==`, `!=`
+- **Boolean / Logical Operators:** `AND`, `OR`, `NOT`, `XOR`, `NOR`, `XNOR`, `NAND`
+- **List and Dictionary Operators:** `==`, `!=`
 
 
 ### Example Conditions:
@@ -75,13 +75,15 @@ HA-Auto repository <a href="https://github.com/eellak/gsoc2021-HA-Auto-Node-RED"
 Actions are essentially messages to actuators in your HA-Auto setup such as air conditioners, lights or speakers.
 Each action takes a single line and follows the following format:
 
-```entity_name.attribute_name: object```
+```yaml
+entity_name.attribute_name: object
+```
 
 Where object can be a string, number, boolean (true/false), list or dictionary. Actions must be separated by a comma
 and a change of line (newline).
 
 ### Examples:
-```
+```yaml
 aircondition.temperature: 25,
 aircondition.mode: "cool",
 aircondition.on: true
